@@ -67,14 +67,16 @@ function scoreOf(series, vol) {
   return score;
 }
 
+const SYMBOLS = ['CBBTC', 'FARTCOIN', 'JITOSOL', 'POPCAT', 'RAY', 'SOL', 'WETH', 'WIF'];
+
 function collectSignals(hour, history, symbols) {
   const signals = new Map();
   for (const sym of symbols) {
-    const bar = hour[sym];
-    if (!bar || !(bar.close > 0)) continue;
+    const bar = hour.bars[sym];
+    if (!bar || !(bar.c > 0)) continue;
     if (!history.has(sym)) history.set(sym, []);
     const series = history.get(sym);
-    series.push(bar.close);
+    series.push(bar.c);
     if (series.length > MAX_HISTORY) series.shift();
     const vol = realisedVol(series);
     if (vol === null) continue;
@@ -125,10 +127,9 @@ export function createStrategy() {
   return {
     onBar(hour) {
       barCount++;
-      const symbols = Object.keys(hour || {});
-      const signals = collectSignals(hour || {}, history, symbols);
+      const signals = collectSignals(hour, history, SYMBOLS);
       const targets = targetWeights(signals);
-      return smooth(current, targets, symbols, barCount);
+      return smooth(current, targets, SYMBOLS, barCount);
     },
   };
 }
