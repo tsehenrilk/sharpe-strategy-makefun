@@ -1,5 +1,7 @@
 # Sharpe-climb strategy entry (make.fun)
 
+
+
 Volatility-scaled multi-horizon momentum strategy for the make.fun
 Sharpe-ratio climb desk round (Thursday 24 December 2026 round, $250 USDC
 over 50 places, deadline 2026-12-31 20:00 HKT).
@@ -55,3 +57,7 @@ Prepared locally only. Not submitted, repo not published. Submission needs
 Henrilk's confirmation, a make.fun account, and a Solana wallet to claim
 any USDC prize. GitHub account: tsehenrilk (linking is optional per the
 official brief; credit counts without it).
+
+[![make.fun · desk-sharpe-climb-20261224](https://make.fun/badge/desk-sharpe-climb-20261224.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224) [![rank](https://make.fun/badge/desk-sharpe-climb-20261224/tsehenrilk/sharpe-strategy-makefun/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224) [![reward](https://make.fun/badge/desk-sharpe-climb-20261224/tsehenrilk/sharpe-strategy-makefun/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261224?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261224)
+
+Bounty: https://make.fun/bounty/desk-sharpe-climb-20261224
